@@ -30,6 +30,7 @@ Dự án phân tích dữ liệu nhân khẩu học, hành vi mua sắm, hiệu 
 
 ## Công nghệ sử dụng
 - **Ngôn ngữ**: Python
+- **Nền tảng**: Google Colab
 - **Xử lý dữ liệu & Machine Learning**: `pandas`, `numpy`, `scikit-learn` (`StandardScaler`, `PCA`, `KMeans`)
 - **Trực quan hóa dữ liệu**: `matplotlib`, `seaborn`
 
