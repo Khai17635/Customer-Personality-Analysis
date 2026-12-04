@@ -2,6 +2,10 @@
 
 Dự án phân tích dữ liệu nhân khẩu học, hành vi mua sắm, hiệu quả chiến dịch marketing và phân cụm khách hàng dựa trên tập dữ liệu `marketing_campaign.csv` (EDA, K-Means Clustering, PCA 2D và RFM).
 
+## Nguồn dữ liệu
+- Dataset: **Customer Personality Analysis** (`marketing_campaign.csv`) trên Kaggle — [imakash3011/customer-personality-analysis](https://www.kaggle.com/datasets/imakash3011/customer-personality-analysis).
+- Tải file `marketing_campaign.csv` từ trang Kaggle ở trên và đặt vào thư mục làm việc trước khi chạy code.
+
 ## Mục tiêu dự án
 - Khám phá và làm sạch dữ liệu khách hàng, thực hiện Feature Engineering (`Age`, `Children`, `Total_Spent`, `Total_Purchases`, `Total_Campaigns_Accepted`, `Has_Children`, `Seniority`).
 - Phân tích phân bố đơn biến, ma trận tương quan, kênh mua sắm và cơ cấu chi tiêu theo ngành hàng.
@@ -30,7 +34,7 @@ Dự án phân tích dữ liệu nhân khẩu học, hành vi mua sắm, hiệu 
 - **Trực quan hóa dữ liệu**: `matplotlib`, `seaborn`
 
 ## Cách chạy
-1. Chuẩn bị file dữ liệu `marketing_campaign.csv` (định dạng phân tách bằng tab `\t`) cùng thư mục với code/notebook.
+1. Tải file `marketing_campaign.csv` từ [Kaggle](https://www.kaggle.com/datasets/imakash3011/customer-personality-analysis) và đặt cùng thư mục với code/notebook.
 2. Cài đặt các thư viện cần thiết:
    ```bash
    pip install pandas numpy matplotlib seaborn scikit-learn
